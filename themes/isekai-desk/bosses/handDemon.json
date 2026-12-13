@@ -1,0 +1,34 @@
+{
+  "size": [
+    140,
+    112
+  ],
+  "hit": [
+    52,
+    48,
+    0,
+    6
+  ],
+  "weak": [
+    [
+      -2,
+      -24
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "handDemon_idle0.png",
+      "handDemon_idle1.png",
+      "handDemon_idle2.png",
+      "handDemon_idle3.png"
+    ],
+    "wind": [
+      "handDemon_wind0.png",
+      "handDemon_wind1.png"
+    ],
+    "stagger": [
+      "handDemon_stagger0.png",
+      "handDemon_stagger1.png"
+    ]
+  }
+}

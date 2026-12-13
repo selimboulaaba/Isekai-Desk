@@ -1,0 +1,2050 @@
+{
+  "id": "isekai-desk",
+  "name": "Isekai Desk",
+  "terms": {
+    "entity": "Character",
+    "entities": "Characters",
+    "basic": "Rookie",
+    "food": "Onigiri",
+    "tank": "World",
+    "breed": "Recruit",
+    "merge": "Fusion",
+    "collection": "Book",
+    "decor": "Prop",
+    "decors": "Props",
+    "event": "Dragon Ball"
+  },
+  "motion": "walk",
+  "environment": {
+    "waterTop": "#6cc0ff",
+    "waterBottom": "#d6efff",
+    "frame": "#6a4a2a",
+    "frameLight": "#a87a4a",
+    "glass": "rgba(255,255,255,0.35)",
+    "floorTop": "#d0ab70",
+    "floorBottom": "#a8844e",
+    "floorHeight": 0.34,
+    "food": {
+      "shape": "onigiri",
+      "size": 10
+    },
+    "bubbles": false,
+    "lightRays": false,
+    "event": {
+      "style": "orb",
+      "color": "#ffa02a",
+      "trail": "#ffe04a"
+    }
+  },
+  "stages": [
+    {
+      "id": "thousandSunny",
+      "minLevel": 1,
+      "name": "Thousand Sunny",
+      "anime": "One Piece",
+      "environment": {
+        "backdrop": "thousandSunny",
+        "frame": "#5a3a22",
+        "frameLight": "#a8704a",
+        "floorHeight": 0.34
+      },
+      "rookie": {
+        "name": "Deckhand",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookiePirate",
+          "hairColor": "#2a1e18",
+          "outfit": "#3a6ad8",
+          "accent": "#d8343c",
+          "pants": "#5a4a3a",
+          "extra": "#d8343c",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-deckhand.png"
+        }
+      }
+    },
+    {
+      "id": "hiddenLeaf",
+      "minLevel": 2,
+      "name": "Hidden Leaf Village",
+      "anime": "Naruto",
+      "environment": {
+        "backdrop": "hiddenLeaf",
+        "frame": "#6a4a2a",
+        "frameLight": "#a87a4a",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(120,200,90,0.9)",
+          "rate": 0.8,
+          "fall": true
+        }
+      },
+      "rookie": {
+        "name": "Genin",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieNinja",
+          "hairColor": "#6a4a2a",
+          "outfit": "#3a5a9a",
+          "accent": "#ffffff",
+          "pants": "#2a3a5a",
+          "extra": "#1a1a24",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-genin.png"
+        }
+      }
+    },
+    {
+      "id": "kameHouse",
+      "minLevel": 3,
+      "name": "Kame House",
+      "anime": "Dragon Ball",
+      "environment": {
+        "backdrop": "kameHouse",
+        "frame": "#2a8a8a",
+        "frameLight": "#6ad0c8",
+        "floorHeight": 0.34
+      },
+      "rookie": {
+        "name": "Kame Pupil",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieTurtle",
+          "outfit": "#ff8a1f",
+          "accent": "#2a4ad8",
+          "pants": "#ff8a1f",
+          "extra2": "#2a4ad8",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-kame.png"
+        }
+      }
+    },
+    {
+      "id": "palletTown",
+      "minLevel": 4,
+      "name": "Pallet Town",
+      "anime": "Pokémon",
+      "environment": {
+        "backdrop": "palletTown",
+        "frame": "#5a8a3a",
+        "frameLight": "#9ad06a",
+        "floorHeight": 0.34
+      },
+      "rookie": {
+        "name": "Trainer",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieTrainer",
+          "hairColor": "#4a3a2a",
+          "outfit": "#d8343c",
+          "accent": "#3aa84a",
+          "pants": "#3a5a9a",
+          "extra": "#e8c070",
+          "mark": "#d8343c",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-trainer.png"
+        }
+      }
+    },
+    {
+      "id": "uaHigh",
+      "minLevel": 5,
+      "name": "U.A. High School",
+      "anime": "My Hero Academia",
+      "environment": {
+        "backdrop": "uaHigh",
+        "frame": "#2a4a8a",
+        "frameLight": "#6a9ae0",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(255,176,204,0.95)",
+          "rate": 1.2,
+          "fall": true
+        }
+      },
+      "rookie": {
+        "name": "UA Pupil",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieUA",
+          "hairColor": "#3a2a2a",
+          "outfit": "#9aa0ac",
+          "accent": "#2a5a3a",
+          "pants": "#2a5a3a",
+          "mark": "#d8343c",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-ua.png"
+        }
+      }
+    },
+    {
+      "id": "miyamizuShrine",
+      "minLevel": 6,
+      "name": "Miyamizu Shrine",
+      "anime": "Your Name",
+      "environment": {
+        "backdrop": "miyamizuShrine",
+        "frame": "#2a2a3a",
+        "frameLight": "#5a5a7a",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(240,110,50,0.95)",
+          "rate": 1,
+          "fall": true
+        }
+      },
+      "rookie": {
+        "name": "Student",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieItomori",
+          "hairColor": "#2a1e18",
+          "outfit": "#2a3a6a",
+          "accent": "#d8343c",
+          "pants": "#2a3a6a",
+          "mark": "#ff5a6a",
+          "eye": "#5a3a2a",
+          "file": "sprites/rookie-student.png"
+        }
+      }
+    },
+    {
+      "id": "aburaya",
+      "minLevel": 7,
+      "name": "Aburaya Bathhouse",
+      "anime": "Spirited Away",
+      "environment": {
+        "backdrop": "aburaya",
+        "frame": "#5a3a2a",
+        "frameLight": "#a8704a",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(255,255,255,0.7)",
+          "rate": 1.2
+        }
+      },
+      "rookie": {
+        "name": "Yuna",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieBathhouse",
+          "hairColor": "#3a2a1e",
+          "outfit": "#f0a0a8",
+          "accent": "#d8343c",
+          "pants": "#f0a0a8",
+          "extra2": "#3a2a1e",
+          "glow": "#9ad8ff",
+          "wood": "#b07a48",
+          "eye": "#2a2a3a",
+          "file": "sprites/rookie-yuna.png"
+        }
+      }
+    },
+    {
+      "id": "fujikasane",
+      "minLevel": 8,
+      "name": "Fujikasane Mountain",
+      "anime": "Demon Slayer",
+      "environment": {
+        "backdrop": "fujikasane",
+        "frame": "#2a1e3a",
+        "frameLight": "#6a4a8a",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(200,154,240,0.95)",
+          "rate": 1.4,
+          "fall": true
+        }
+      },
+      "rookie": {
+        "name": "Trainee",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieSlayer",
+          "hairColor": "#2a1e18",
+          "outfit": "#f4f0e8",
+          "accent": "#3a8ad8",
+          "pants": "#1a1a24",
+          "eye": "#5a2a2a",
+          "gold": "#ffcf3a",
+          "file": "sprites/rookie-trainee.png"
+        }
+      }
+    },
+    {
+      "id": "shiganshina",
+      "minLevel": 9,
+      "name": "Shiganshina District",
+      "anime": "Attack on Titan",
+      "environment": {
+        "backdrop": "shiganshina",
+        "frame": "#5a5248",
+        "frameLight": "#9a9284",
+        "floorHeight": 0.34
+      },
+      "rookie": {
+        "name": "Cadet",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookieCadet",
+          "hairColor": "#8a6a3a",
+          "outfit": "#a8784a",
+          "accent": "#f4f4ff",
+          "pants": "#f4f0e8",
+          "extra": "#2a6a4a",
+          "eye": "#3a5a3a",
+          "file": "sprites/rookie-cadet.png"
+        }
+      }
+    },
+    {
+      "id": "tokyo3",
+      "minLevel": 10,
+      "name": "Tokyo-3",
+      "anime": "Neon Genesis Evangelion",
+      "series": "Evangelion",
+      "environment": {
+        "backdrop": "tokyo3",
+        "frame": "#3a2a5a",
+        "frameLight": "#7a5aa8",
+        "floorHeight": 0.34,
+        "particles": {
+          "color": "rgba(90,255,232,0.85)",
+          "rate": 0.8
+        }
+      },
+      "rookie": {
+        "name": "Pilot",
+        "sprite": {
+          "shape": "chibi",
+          "design": "rookiePilot",
+          "hairColor": "#6ab8ff",
+          "outfit": "#f4f4f8",
+          "accent": "#d8343c",
+          "pants": "#f4f4f8",
+          "mark": "#d8343c",
+          "glow": "#ffd83a",
+          "eye": "#d8343c",
+          "file": "sprites/rookie-pilot.png"
+        }
+      }
+    }
+  ],
+  "legacyStageOrder": [
+    "hiddenLeaf",
+    "thousandSunny",
+    "kameHouse",
+    "palletTown",
+    "uaHigh",
+    "fujikasane",
+    "miyamizuShrine",
+    "aburaya",
+    "shiganshina",
+    "tokyo3"
+  ],
+  "rarities": [
+    {
+      "level": 0,
+      "name": "Rookie",
+      "color": "#b8b4c8",
+      "label": "Rookie"
+    },
+    {
+      "level": 1,
+      "name": "C",
+      "color": "#7ac86a",
+      "label": "C rank"
+    },
+    {
+      "level": 2,
+      "name": "B",
+      "color": "#3fb8ff",
+      "label": "B rank"
+    },
+    {
+      "level": 3,
+      "name": "A",
+      "color": "#a86aff",
+      "label": "A rank"
+    },
+    {
+      "level": 4,
+      "name": "S",
+      "color": "#ffb020",
+      "label": "S rank"
+    },
+    {
+      "level": 5,
+      "name": "SS",
+      "color": "#ff4f8b",
+      "label": "SS rank"
+    }
+  ],
+  "basic": {
+    "id": "C000",
+    "name": "Rookie",
+    "anime": "Freshly summoned",
+    "sprite": {
+      "shape": "chibi",
+      "design": "rookieNinja",
+      "hairColor": "#6a4a2a",
+      "outfit": "#3a5a9a",
+      "accent": "#ffffff",
+      "pants": "#2a3a5a",
+      "extra": "#1a1a24",
+      "eye": "#2a2a3a"
+    },
+    "stageScale": [
+      0.6,
+      0.8,
+      1
+    ]
+  },
+  "species": [
+    {
+      "id": "C001",
+      "name": "Sakura",
+      "anime": "Sakura Haruno · Naruto",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "sakuraHaruno",
+        "hairColor": "#ff9ab8",
+        "outfit": "#d8343c",
+        "accent": "#ffffff",
+        "pants": "#2a2a38",
+        "extra": "#3a5ac8",
+        "extra2": "#ff9ab8",
+        "eye": "#3ac86a",
+        "file": "sprites/sakura.png"
+      }
+    },
+    {
+      "id": "C002",
+      "name": "Usopp",
+      "anime": "One Piece",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "usopp",
+        "hairColor": "#1a1a24",
+        "outfit": "#a8e070",
+        "accent": "#ffcf3a",
+        "pants": "#8a6a3a",
+        "extra2": "#e8c040",
+        "skin": "#b88050",
+        "eye": "#1a1a24",
+        "wood": "#8a5a32",
+        "file": "sprites/usopp.png"
+      }
+    },
+    {
+      "id": "C003",
+      "name": "Kiki",
+      "anime": "Kiki's Delivery Service",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "kiki",
+        "hairColor": "#2a1e18",
+        "outfit": "#2a2448",
+        "accent": "#d8343c",
+        "pants": "#2a2448",
+        "eye": "#2a1e18",
+        "gold": "#e8c070",
+        "file": "sprites/kiki.png"
+      }
+    },
+    {
+      "id": "C004",
+      "name": "Doraemon",
+      "anime": "Doraemon",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "doraemon",
+        "skin": "#1e9ae6",
+        "mark": "#d8343c",
+        "gold": "#ffd23f",
+        "file": "sprites/doraemon.png"
+      }
+    },
+    {
+      "id": "C005",
+      "name": "Kyubey",
+      "anime": "Madoka Magica",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "kyubey",
+        "skin": "#f8f6fc",
+        "mark": "#d8343c",
+        "gold": "#ffcf3a",
+        "extra2": "#ffb0c8",
+        "file": "sprites/kyubey.png"
+      }
+    },
+    {
+      "id": "C006",
+      "name": "Ochaco",
+      "anime": "Ochaco Uraraka · My Hero Academia",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "ochaco",
+        "hairColor": "#6a4232",
+        "outfit": "#f0a0b8",
+        "accent": "#2a2a38",
+        "pants": "#2a2a38",
+        "extra": "#ff6a9a",
+        "eye": "#6a3a2a",
+        "glow": "#c8f0ff",
+        "file": "sprites/ochaco.png"
+      }
+    },
+    {
+      "id": "C007",
+      "name": "Nami",
+      "anime": "One Piece",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "nami",
+        "hairColor": "#ff8a2a",
+        "outfit": "#4a8ae8",
+        "accent": "#3a7ad8",
+        "pants": "#3a5a9a",
+        "extra": "#3a6ad8",
+        "eye": "#8a5a3a",
+        "gold": "#c8a050",
+        "file": "sprites/nami.png"
+      }
+    },
+    {
+      "id": "C008",
+      "name": "Rei",
+      "anime": "Rei Hino · Sailor Moon",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "reiHino",
+        "hairColor": "#1a1a2a",
+        "outfit": "#d8343c",
+        "accent": "#d8343c",
+        "pants": "#d8343c",
+        "extra2": "#ffb020",
+        "mark": "#ff5a2a",
+        "eye": "#8a5ad0",
+        "file": "sprites/rei.png"
+      }
+    },
+    {
+      "id": "C009",
+      "name": "Gundam",
+      "anime": "RX-78-2 Gundam · Mobile Suit Gundam",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "gundam",
+        "extra": "#2a5ad8",
+        "mark": "#d8343c",
+        "gold": "#ffcf3a",
+        "glow": "#5affb0",
+        "file": "sprites/gundam.png"
+      }
+    },
+    {
+      "id": "C010",
+      "name": "Rock Lee",
+      "anime": "Naruto",
+      "rarity": 1,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "rockLee",
+        "hairColor": "#1a1a24",
+        "outfit": "#2aa84a",
+        "accent": "#ff9a1f",
+        "pants": "#2aa84a",
+        "mark": "#d8343c",
+        "eye": "#1a1a24",
+        "file": "sprites/rock-lee.png"
+      }
+    },
+    {
+      "id": "C011",
+      "name": "Natsu",
+      "anime": "Natsu Dragneel · Fairy Tail",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "natsu",
+        "hairColor": "#ff9ab8",
+        "outfit": "#2a2238",
+        "accent": "#ffcf3a",
+        "pants": "#f4f0e8",
+        "mark": "#d8343c",
+        "glow": "#ffb020",
+        "eye": "#1a1a24",
+        "file": "sprites/natsu.png"
+      }
+    },
+    {
+      "id": "C012",
+      "name": "Inuyasha",
+      "anime": "Inuyasha",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "inuyasha",
+        "hairColor": "#f4f4ff",
+        "outfit": "#d8343c",
+        "accent": "#f4f4ff",
+        "pants": "#d8343c",
+        "extra": "#6a3a8a",
+        "wood": "#5a3a22",
+        "metal": "#d8d8e4",
+        "eye": "#ffb020",
+        "file": "sprites/inuyasha.png"
+      }
+    },
+    {
+      "id": "C013",
+      "name": "Usagi",
+      "anime": "Usagi Tsukino · Sailor Moon",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "usagi",
+        "hairColor": "#ffe08a",
+        "outfit": "#3a6ad8",
+        "accent": "#3a6ad8",
+        "pants": "#3a6ad8",
+        "mark": "#d8343c",
+        "eye": "#3a8ad8",
+        "file": "sprites/usagi.png"
+      }
+    },
+    {
+      "id": "C014",
+      "name": "Edward",
+      "anime": "Edward Elric · Fullmetal Alchemist",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "edwardElric",
+        "hairColor": "#ffd23f",
+        "outfit": "#d8343c",
+        "accent": "#1a1a24",
+        "pants": "#1a1a24",
+        "extra": "#1a1a24",
+        "glow": "#6ae0ff",
+        "eye": "#e8a020",
+        "file": "sprites/edward.png"
+      }
+    },
+    {
+      "id": "C015",
+      "name": "Gon",
+      "anime": "Gon Freecss · Hunter x Hunter",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "gon",
+        "hairColor": "#1a1a24",
+        "outfit": "#3aa84a",
+        "accent": "#f4f0e8",
+        "pants": "#3aa84a",
+        "extra2": "#ff9a2a",
+        "eye": "#a8702a",
+        "wood": "#8a5a32",
+        "file": "sprites/gon.png"
+      }
+    },
+    {
+      "id": "C016",
+      "name": "Winry",
+      "anime": "Winry Rockbell · Fullmetal Alchemist",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "winry",
+        "hairColor": "#ffe08a",
+        "outfit": "#6a7a98",
+        "accent": "#ffcf3a",
+        "pants": "#6a7a98",
+        "extra": "#d8343c",
+        "eye": "#3a8ad8",
+        "file": "sprites/winry.png"
+      }
+    },
+    {
+      "id": "C017",
+      "name": "Megumin",
+      "anime": "Konosuba",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "megumin",
+        "hairColor": "#2a1e18",
+        "outfit": "#c8283c",
+        "accent": "#ffcf3a",
+        "pants": "#1a1a24",
+        "extra": "#1a1a24",
+        "mark": "#d8343c",
+        "eye": "#d8343c",
+        "wood": "#6a4a2a",
+        "file": "sprites/megumin.png"
+      }
+    },
+    {
+      "id": "C018",
+      "name": "Ash",
+      "anime": "Ash Ketchum · Pokémon",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "ash",
+        "hairColor": "#1a1a24",
+        "outfit": "#2a5ad8",
+        "accent": "#3aa84a",
+        "pants": "#3a5a8a",
+        "extra": "#d8343c",
+        "gold": "#ffd83a",
+        "mark": "#d8343c",
+        "eye": "#6a4a2a",
+        "file": "sprites/ash.png"
+      }
+    },
+    {
+      "id": "C019",
+      "name": "Eren",
+      "anime": "Eren Yeager · Attack on Titan",
+      "rarity": 2,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "erenYeager",
+        "hairColor": "#4a3020",
+        "outfit": "#a8784a",
+        "accent": "#f4f4ff",
+        "pants": "#f4f0e8",
+        "extra": "#2a6a4a",
+        "eye": "#3aa88a",
+        "file": "sprites/eren.png"
+      }
+    },
+    {
+      "id": "C020",
+      "name": "Nezuko",
+      "anime": "Nezuko Kamado · Demon Slayer",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "nezuko",
+        "hairColor": "#1a1a24",
+        "outfit": "#ff9ab8",
+        "accent": "#ff9ab8",
+        "pants": "#ff9ab8",
+        "extra": "#7a4a2a",
+        "extra2": "#ff8a3a",
+        "eye": "#ff5a9a",
+        "wood": "#8a6a3a",
+        "gold": "#5a8a3a",
+        "mark": "#d8343c",
+        "file": "sprites/nezuko.png"
+      }
+    },
+    {
+      "id": "C021",
+      "name": "Kakashi",
+      "anime": "Kakashi Hatake · Naruto",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "kakashi",
+        "hairColor": "#d8dce8",
+        "outfit": "#2a3a6a",
+        "accent": "#4a7a4a",
+        "pants": "#2a3a6a",
+        "extra": "#1a2a4a",
+        "gold": "#ff9a2a",
+        "mark": "#d8343c",
+        "eye": "#1a1a24",
+        "file": "sprites/kakashi.png"
+      }
+    },
+    {
+      "id": "C022",
+      "name": "Rem",
+      "anime": "Re:Zero",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "rem",
+        "hairColor": "#6ab8ff",
+        "outfit": "#1e2248",
+        "accent": "#4a6ad8",
+        "pants": "#1e2248",
+        "mark": "#1e2248",
+        "eye": "#3a8ad8",
+        "file": "sprites/rem.png"
+      }
+    },
+    {
+      "id": "C023",
+      "name": "Tanjiro",
+      "anime": "Tanjiro Kamado · Demon Slayer",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "tanjiro",
+        "hairColor": "#5a1e2a",
+        "outfit": "#2a8a5a",
+        "accent": "#2a8a5a",
+        "pants": "#1a1a24",
+        "extra": "#1a1a24",
+        "extra2": "#d8b880",
+        "mark": "#b8281e",
+        "eye": "#a8302a",
+        "wood": "#c8a070",
+        "gold": "#ffcf3a",
+        "file": "sprites/tanjiro.png"
+      }
+    },
+    {
+      "id": "C024",
+      "name": "Deku",
+      "anime": "Izuku Midoriya · My Hero Academia",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "deku",
+        "hairColor": "#1e5a3a",
+        "outfit": "#2a9a6a",
+        "accent": "#ff9a1f",
+        "pants": "#2a9a6a",
+        "extra": "#d8343c",
+        "glow": "#9affd8",
+        "eye": "#2a8a4a",
+        "file": "sprites/deku.png"
+      }
+    },
+    {
+      "id": "C025",
+      "name": "Luffy",
+      "anime": "Monkey D. Luffy · One Piece",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "luffy",
+        "hairColor": "#1a1a24",
+        "outfit": "#d8343c",
+        "accent": "#ffd23f",
+        "pants": "#2a4a9a",
+        "extra2": "#f0d070",
+        "mark": "#b8281e",
+        "eye": "#1a1a24",
+        "wood": "#c8a050",
+        "file": "sprites/luffy.png"
+      }
+    },
+    {
+      "id": "C026",
+      "name": "Mikasa",
+      "anime": "Mikasa Ackerman · Attack on Titan",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "mikasa",
+        "hairColor": "#1a1a24",
+        "outfit": "#a8784a",
+        "accent": "#f4f4ff",
+        "pants": "#f4f0e8",
+        "extra": "#2a6a4a",
+        "mark": "#c8283c",
+        "eye": "#3a3a48",
+        "file": "sprites/mikasa.png"
+      }
+    },
+    {
+      "id": "C027",
+      "name": "Zoro",
+      "anime": "Roronoa Zoro · One Piece",
+      "rarity": 3,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "zoro",
+        "hairColor": "#3ac86a",
+        "outfit": "#f4f0e8",
+        "accent": "#3aa84a",
+        "pants": "#1e2a22",
+        "mark": "#b8281e",
+        "gold": "#ffcf3a",
+        "eye": "#1a1a24",
+        "file": "sprites/zoro.png"
+      }
+    },
+    {
+      "id": "C028",
+      "name": "Gojo",
+      "anime": "Satoru Gojo · Jujutsu Kaisen",
+      "rarity": 4,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "gojo",
+        "hairColor": "#f4f4ff",
+        "outfit": "#1e2236",
+        "accent": "#3a6ad8",
+        "pants": "#1e2236",
+        "glow": "#a86aff",
+        "eye": "#6ad8ff",
+        "file": "sprites/gojo.png"
+      }
+    },
+    {
+      "id": "C029",
+      "name": "Emilia",
+      "anime": "Re:Zero",
+      "rarity": 4,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "emilia",
+        "hairColor": "#e8ecf8",
+        "outfit": "#f4f8ff",
+        "accent": "#8a5ad0",
+        "pants": "#a8c8e8",
+        "glow": "#9ae0ff",
+        "metal": "#b8bccc",
+        "eye": "#8a5ad0",
+        "mark": "#ff8aa8",
+        "file": "sprites/emilia.png"
+      }
+    },
+    {
+      "id": "C030",
+      "name": "Levi",
+      "anime": "Levi Ackerman · Attack on Titan",
+      "rarity": 4,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "levi",
+        "hairColor": "#1a1a24",
+        "outfit": "#a8784a",
+        "accent": "#f4f4ff",
+        "pants": "#f4f0e8",
+        "extra": "#2a6a4a",
+        "eye": "#3a3a48",
+        "file": "sprites/levi.png"
+      }
+    },
+    {
+      "id": "C031",
+      "name": "Laputa Bot",
+      "anime": "Laputa Robot · Castle in the Sky",
+      "rarity": 4,
+      "large": true,
+      "sprite": {
+        "shape": "laputaRobot",
+        "skin": "#8a6a4a",
+        "stone": "#6a5a4a",
+        "moss": "#5f8a3f",
+        "glow": "#ff7a3a",
+        "mark": "#ffffff",
+        "file": "sprites/laputa-bot.png"
+      }
+    },
+    {
+      "id": "C032",
+      "name": "Ichigo",
+      "anime": "Ichigo Kurosaki · Bleach",
+      "rarity": 4,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "ichigo",
+        "hairColor": "#ff8a2a",
+        "outfit": "#1a1a24",
+        "accent": "#f4f4f4",
+        "pants": "#1a1a24",
+        "metal": "#c8ccd8",
+        "eye": "#8a5a2a",
+        "file": "sprites/ichigo.png"
+      }
+    },
+    {
+      "id": "C033",
+      "name": "Saber",
+      "anime": "Artoria Pendragon · Fate/stay night",
+      "rarity": 4,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "saber",
+        "hairColor": "#ffe08a",
+        "outfit": "#2a4ac8",
+        "accent": "#c8ccd8",
+        "pants": "#2a3a8a",
+        "metal": "#d8dce8",
+        "gold": "#ffcf3a",
+        "eye": "#3aa86a",
+        "file": "sprites/saber.png"
+      }
+    },
+    {
+      "id": "C034",
+      "name": "Goku",
+      "anime": "Son Goku (Super Saiyan) · Dragon Ball",
+      "rarity": 5,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "gokuSSJ",
+        "hairColor": "#ffe03a",
+        "outfit": "#ff8a1f",
+        "accent": "#2a4ad8",
+        "pants": "#ff8a1f",
+        "extra2": "#2a4ad8",
+        "mark": "#d8343c",
+        "glow": "#fff07a",
+        "eye": "#3ac8b0",
+        "file": "sprites/goku.png"
+      }
+    },
+    {
+      "id": "C035",
+      "name": "Naruto",
+      "anime": "Naruto Uzumaki (Hokage) · Naruto",
+      "rarity": 5,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "naruto",
+        "hairColor": "#ffd23f",
+        "outfit": "#ff8a1f",
+        "accent": "#1a1a24",
+        "pants": "#ff8a1f",
+        "extra": "#1a1a24",
+        "mark": "#d8343c",
+        "eye": "#3a8ad8",
+        "file": "sprites/naruto.png"
+      }
+    },
+    {
+      "id": "C036",
+      "name": "Eva-01",
+      "anime": "Evangelion Unit-01 · Evangelion",
+      "rarity": 5,
+      "large": true,
+      "sprite": {
+        "shape": "eva01",
+        "skin": "#6a3aa8",
+        "accent": "#7aea4a",
+        "extra": "#ff9a1f",
+        "glow": "#ffd83a",
+        "gold": "#ff5a3a",
+        "file": "sprites/eva-01.png"
+      }
+    },
+    {
+      "id": "C037",
+      "name": "Kurama",
+      "anime": "Kurama, Nine-Tailed Fox · Naruto",
+      "rarity": 5,
+      "large": true,
+      "sprite": {
+        "shape": "kurama",
+        "skin": "#ff6a1a",
+        "gold": "#ffcf3a",
+        "file": "sprites/kurama.png"
+      }
+    },
+    {
+      "id": "C038",
+      "name": "Kirito",
+      "anime": "Sword Art Online",
+      "rarity": 5,
+      "large": false,
+      "sprite": {
+        "shape": "chibi",
+        "design": "kirito",
+        "hairColor": "#1a1a24",
+        "outfit": "#1e1e2a",
+        "accent": "#c8ccd8",
+        "pants": "#1a1a24",
+        "metal": "#5a5a6a",
+        "glow": "#6ae0e8",
+        "eye": "#4a4a5a",
+        "file": "sprites/kirito.png"
+      }
+    },
+    {
+      "id": "C900",
+      "name": "Totoro",
+      "anime": "My Neighbor Totoro",
+      "rarity": 4,
+      "large": true,
+      "craftOnly": true,
+      "sprite": {
+        "shape": "totoro",
+        "skin": "#7a8698",
+        "extra2": "#f0e8d0",
+        "moss": "#4a9a3a",
+        "file": "sprites/totoro.png"
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "species": "C900",
+      "grade": 1,
+      "materials": [
+        {
+          "species": "C015",
+          "grade": 1,
+          "amount": 1
+        },
+        {
+          "species": "C004",
+          "grade": 1,
+          "amount": 3
+        },
+        {
+          "species": "C005",
+          "grade": 1,
+          "amount": 3
+        },
+        {
+          "species": "C001",
+          "grade": 1,
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "species": "C900",
+      "grade": 2,
+      "materials": [
+        {
+          "species": "C900",
+          "grade": 1,
+          "amount": 1
+        },
+        {
+          "species": "C004",
+          "grade": 2,
+          "amount": 3
+        },
+        {
+          "species": "C005",
+          "grade": 2,
+          "amount": 3
+        },
+        {
+          "species": "C001",
+          "grade": 2,
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "species": "C900",
+      "grade": 3,
+      "materials": [
+        {
+          "species": "C900",
+          "grade": 2,
+          "amount": 1
+        },
+        {
+          "species": "C004",
+          "grade": 3,
+          "amount": 3
+        },
+        {
+          "species": "C005",
+          "grade": 3,
+          "amount": 3
+        },
+        {
+          "species": "C001",
+          "grade": 3,
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "species": "C900",
+      "grade": 4,
+      "materials": [
+        {
+          "species": "C900",
+          "grade": 3,
+          "amount": 1
+        },
+        {
+          "species": "C004",
+          "grade": 4,
+          "amount": 3
+        },
+        {
+          "species": "C005",
+          "grade": 4,
+          "amount": 3
+        },
+        {
+          "species": "C001",
+          "grade": 4,
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "species": "C900",
+      "grade": 5,
+      "materials": [
+        {
+          "species": "C900",
+          "grade": 4,
+          "amount": 1
+        },
+        {
+          "species": "C004",
+          "grade": 5,
+          "amount": 3
+        },
+        {
+          "species": "C005",
+          "grade": 5,
+          "amount": 3
+        },
+        {
+          "species": "C001",
+          "grade": 5,
+          "amount": 3
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "id": "P01",
+      "name": "Ichiraku",
+      "sprite": {
+        "file": "props/ichiraku.png",
+        "noFlip": true,
+        "shape": "ramenstand",
+        "color": "#d8343c"
+      },
+      "world": "hiddenLeaf"
+    },
+    {
+      "id": "P02",
+      "name": "Posts",
+      "sprite": {
+        "file": "props/training-posts.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "hiddenLeaf"
+    },
+    {
+      "id": "P03",
+      "name": "4-Star Ball",
+      "sprite": {
+        "file": "props/dragon-ball.png",
+        "shape": "dragonball",
+        "color": "#ff9a1f"
+      },
+      "world": "kameHouse"
+    },
+    {
+      "id": "P04",
+      "name": "Mikan tree",
+      "sprite": {
+        "file": "props/mikan-tree.png",
+        "shape": "tree",
+        "color": "#4caf50",
+        "accent": "#ff9a1f"
+      },
+      "world": "thousandSunny"
+    },
+    {
+      "id": "P05",
+      "name": "Wanted",
+      "sprite": {
+        "file": "props/wanted-poster.png",
+        "noFlip": true,
+        "shape": "poster",
+        "color": "#f0d080"
+      },
+      "world": "thousandSunny"
+    },
+    {
+      "id": "P06",
+      "name": "Straw hat",
+      "sprite": {
+        "file": "props/straw-hat.png",
+        "shape": "strawhat",
+        "color": "#e8c070"
+      },
+      "world": "thousandSunny"
+    },
+    {
+      "id": "P07",
+      "name": "Poké Ball",
+      "sprite": {
+        "file": "props/poke-ball.png",
+        "shape": "pokeball",
+        "color": "#d8343c"
+      },
+      "world": "palletTown"
+    },
+    {
+      "id": "P08",
+      "name": "Torii",
+      "sprite": {
+        "file": "props/torii.png",
+        "shape": "torii",
+        "color": "#d8343c"
+      },
+      "world": "miyamizuShrine"
+    },
+    {
+      "id": "P09",
+      "name": "Susuwatari",
+      "sprite": {
+        "file": "props/susuwatari.png",
+        "shape": "soot",
+        "color": "#1a1a24"
+      },
+      "world": "aburaya"
+    },
+    {
+      "id": "P10",
+      "name": "Miso ramen",
+      "sprite": {
+        "file": "props/miso-ramen.png",
+        "shape": "bowl",
+        "color": "#d8343c"
+      },
+      "world": "hiddenLeaf"
+    },
+    {
+      "id": "P11",
+      "name": "Bus stop",
+      "sprite": {
+        "file": "props/bus-stop.png",
+        "noFlip": true,
+        "shape": "busstop",
+        "color": "#9aa3ad"
+      },
+      "world": "aburaya"
+    },
+    {
+      "id": "P12",
+      "name": "Wings flag",
+      "sprite": {
+        "file": "props/wings-flag.png",
+        "shape": "wingsflag",
+        "color": "#2a5a3a"
+      },
+      "world": "shiganshina"
+    },
+    {
+      "id": "P13",
+      "name": "Pallet sign",
+      "sprite": {
+        "file": "props/pallet-sign.png",
+        "noFlip": true,
+        "shape": "sign",
+        "color": "#8a5a32"
+      },
+      "world": "palletTown"
+    },
+    {
+      "id": "P14",
+      "name": "No-Face",
+      "sprite": {
+        "file": "props/no-face.png",
+        "shape": "noface",
+        "color": "#1a1a24"
+      },
+      "world": "aburaya"
+    },
+    {
+      "id": "P15",
+      "name": "Hoi-Poi capsule",
+      "sprite": {
+        "file": "props/capsule.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "kameHouse"
+    },
+    {
+      "id": "P16",
+      "name": "Turtle shell",
+      "sprite": {
+        "file": "props/turtle-shell.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "kameHouse"
+    },
+    {
+      "id": "P17",
+      "name": "Pokédex",
+      "sprite": {
+        "file": "props/pokedex.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "palletTown"
+    },
+    {
+      "id": "P18",
+      "name": "All Might poster",
+      "sprite": {
+        "file": "props/all-might-poster.png",
+        "shape": "posts",
+        "color": "#8a5a32",
+        "noFlip": true
+      },
+      "world": "uaHigh"
+    },
+    {
+      "id": "P19",
+      "name": "Hero case",
+      "sprite": {
+        "file": "props/hero-case.png",
+        "shape": "posts",
+        "color": "#8a5a32",
+        "noFlip": true
+      },
+      "world": "uaHigh"
+    },
+    {
+      "id": "P20",
+      "name": "1-pointer robot",
+      "sprite": {
+        "file": "props/training-robot.png",
+        "shape": "posts",
+        "color": "#8a5a32",
+        "noFlip": true
+      },
+      "world": "uaHigh"
+    },
+    {
+      "id": "P21",
+      "name": "Kumihimo",
+      "sprite": {
+        "file": "props/kumihimo.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "miyamizuShrine"
+    },
+    {
+      "id": "P22",
+      "name": "Stone lantern",
+      "sprite": {
+        "file": "props/stone-lantern.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "miyamizuShrine"
+    },
+    {
+      "id": "P23",
+      "name": "Wisteria",
+      "sprite": {
+        "file": "props/wisteria.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "fujikasane"
+    },
+    {
+      "id": "P24",
+      "name": "Katana rack",
+      "sprite": {
+        "file": "props/katana-rack.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "fujikasane"
+    },
+    {
+      "id": "P25",
+      "name": "Nezuko's box",
+      "sprite": {
+        "file": "props/nezuko-box.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "fujikasane"
+    },
+    {
+      "id": "P26",
+      "name": "Wall cannon",
+      "sprite": {
+        "file": "props/cannon.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "shiganshina"
+    },
+    {
+      "id": "P27",
+      "name": "Supply crates",
+      "sprite": {
+        "file": "props/supply-crates.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "shiganshina"
+    },
+    {
+      "id": "P28",
+      "name": "Power pole",
+      "sprite": {
+        "file": "props/utility-pole.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "tokyo3"
+    },
+    {
+      "id": "P29",
+      "name": "Vending machine",
+      "sprite": {
+        "file": "props/vending-machine.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "tokyo3"
+    },
+    {
+      "id": "P30",
+      "name": "Barricade",
+      "sprite": {
+        "file": "props/barricade.png",
+        "shape": "posts",
+        "color": "#8a5a32"
+      },
+      "world": "tokyo3"
+    },
+    {
+      "id": "P31",
+      "name": "Festival lanterns",
+      "sprite": {
+        "file": "props/festival-lanterns.png",
+        "shape": "posts",
+        "color": "#d8343c"
+      },
+      "world": "festival"
+    }
+  ],
+  "hiddenBonds": [
+    {
+      "id": "team7",
+      "name": "Team 7",
+      "members": [
+        "C035",
+        "C001",
+        "C021"
+      ],
+      "effect": "power",
+      "bonus": 0.2,
+      "hint": "A ninja squad of three and their sensei."
+    },
+    {
+      "id": "strawhats",
+      "name": "Straw Hat Crew",
+      "members": [
+        "C025",
+        "C027",
+        "C007",
+        "C002"
+      ],
+      "effect": "power",
+      "bonus": 0.25,
+      "hint": "A captain, a swordsman, a navigator and a sniper."
+    },
+    {
+      "id": "kamado",
+      "name": "Kamado Siblings",
+      "members": [
+        "C023",
+        "C020"
+      ],
+      "effect": "power",
+      "bonus": 0.15,
+      "hint": "A brother and the sister he carries in a box."
+    },
+    {
+      "id": "surveycorps",
+      "name": "Survey Corps Elite",
+      "members": [
+        "C019",
+        "C026",
+        "C030"
+      ],
+      "effect": "power",
+      "bonus": 0.2,
+      "hint": "Three soldiers who fly beyond the walls."
+    },
+    {
+      "id": "jinchuriki",
+      "name": "Nine-Tails Pact",
+      "members": [
+        "C035",
+        "C037"
+      ],
+      "effect": "power",
+      "bonus": 0.25,
+      "hint": "A host and the fox sealed inside him."
+    },
+    {
+      "id": "blademasters",
+      "name": "Blade Masters",
+      "members": [
+        "C027",
+        "C038",
+        "C032"
+      ],
+      "effect": "power",
+      "bonus": 0.2,
+      "hint": "Three swordsmen from three different worlds."
+    },
+    {
+      "id": "strongest",
+      "name": "The Strongest",
+      "members": [
+        "C034",
+        "C028"
+      ],
+      "effect": "power",
+      "bonus": 0.2,
+      "hint": "A Saiyan and a sorcerer who both claim the title."
+    },
+    {
+      "id": "giantrobots",
+      "name": "Giant Robots",
+      "members": [
+        "C009",
+        "C036"
+      ],
+      "effect": "power",
+      "bonus": 0.2,
+      "hint": "Two machines piloted by teenagers."
+    },
+    {
+      "id": "explosion",
+      "name": "Fire and Explosions",
+      "members": [
+        "C011",
+        "C017"
+      ],
+      "effect": "power",
+      "bonus": 0.15,
+      "hint": "A fire dragon slayer and an explosion fanatic."
+    },
+    {
+      "id": "sailor",
+      "name": "Sailor Guardians",
+      "members": [
+        "C013",
+        "C008"
+      ],
+      "effect": "power",
+      "bonus": 0.15,
+      "hint": "Moon and Mars, in the name of love and justice."
+    },
+    {
+      "id": "automail",
+      "name": "Automail Partners",
+      "members": [
+        "C014",
+        "C016"
+      ],
+      "effect": "exp",
+      "bonus": 0.3,
+      "hint": "An alchemist and the mechanic who builds his arm."
+    },
+    {
+      "id": "emiliacamp",
+      "name": "Emilia Camp",
+      "members": [
+        "C029",
+        "C022"
+      ],
+      "effect": "exp",
+      "bonus": 0.25,
+      "hint": "A half-elf and a devoted maid."
+    },
+    {
+      "id": "ghibli",
+      "name": "Ghibli Friends",
+      "members": [
+        "C003",
+        "C900",
+        "C031"
+      ],
+      "effect": "exp",
+      "bonus": 0.3,
+      "hint": "A witch, a forest spirit and a robot gardener."
+    },
+    {
+      "id": "class1a",
+      "name": "Class 1-A",
+      "members": [
+        "C024",
+        "C006"
+      ],
+      "effect": "exp",
+      "bonus": 0.2,
+      "hint": "Two first-years at the hero academy."
+    }
+  ],
+  "lines": {
+    "C001": {
+      "lines": [
+        "Shannaro!",
+        "I can heal you, hold still.",
+        "Naruto, focus!"
+      ],
+      "skill": "Cherry Blossom Impact"
+    },
+    "C002": {
+      "lines": [
+        "I have 8,000 followers!",
+        "My leg is shaking...",
+        "Brave warrior of the sea!"
+      ],
+      "skill": "Firebird Star"
+    },
+    "C003": {
+      "lines": [
+        "Deliveries are open!",
+        "Jiji, we are flying!",
+        "Fresh bread from the bakery."
+      ],
+      "skill": "Broom Dive"
+    },
+    "C004": {
+      "lines": [
+        "Want a dorayaki?",
+        "Let me check my pocket...",
+        "Anywhere Door, open!"
+      ],
+      "skill": "Air Cannon"
+    },
+    "C005": {
+      "lines": [
+        "Make a contract with me!",
+        "Your wish can come true.",
+        "..."
+      ],
+      "skill": "Soul Gem Flash"
+    },
+    "C006": {
+      "lines": [
+        "Zero Gravity!",
+        "Plus Ultra!",
+        "Deku, you can do it!"
+      ],
+      "skill": "Meteor Shower"
+    },
+    "C007": {
+      "lines": [
+        "That will cost you!",
+        "A storm is coming.",
+        "I love tangerines."
+      ],
+      "skill": "Thunder Lance Tempo"
+    },
+    "C008": {
+      "lines": [
+        "Fire soul!",
+        "In the name of Mars!",
+        "I sense something."
+      ],
+      "skill": "Mars Flame Sniper"
+    },
+    "C009": {
+      "lines": [
+        "RX-78-2, launching.",
+        "Beam rifle ready.",
+        "Target acquired."
+      ],
+      "skill": "Beam Saber Slash"
+    },
+    "C010": {
+      "lines": [
+        "Youth is power!",
+        "Five hundred laps!",
+        "Gai-sensei!"
+      ],
+      "skill": "Front Lotus"
+    },
+    "C011": {
+      "lines": [
+        "I'm all fired up!",
+        "Fairy Tail rules!",
+        "Food first!"
+      ],
+      "skill": "Fire Dragon Roar"
+    },
+    "C012": {
+      "lines": [
+        "Feh.",
+        "Kagome, stay back!",
+        "I smell a demon."
+      ],
+      "skill": "Wind Scar"
+    },
+    "C013": {
+      "lines": [
+        "In the name of the moon!",
+        "I am so hungry...",
+        "Luna, help!"
+      ],
+      "skill": "Moon Tiara Action"
+    },
+    "C014": {
+      "lines": [
+        "Don't call me short!",
+        "Equivalent exchange.",
+        "Clap and transmute!"
+      ],
+      "skill": "Alchemy Spikes"
+    },
+    "C015": {
+      "lines": [
+        "Rock, paper, scissors!",
+        "I will find my dad.",
+        "Killua, look!"
+      ],
+      "skill": "Jajanken"
+    },
+    "C016": {
+      "lines": [
+        "Did you break it AGAIN?",
+        "Oil and wrenches!",
+        "Automail is art."
+      ],
+      "skill": "Wrench Throw"
+    },
+    "C017": {
+      "lines": [
+        "EXPLOSION!",
+        "Crimson Demon power!",
+        "One spell a day is enough."
+      ],
+      "skill": "Explosion"
+    },
+    "C018": {
+      "lines": [
+        "Gotta catch them all!",
+        "I choose you!",
+        "Pallet Town forever."
+      ],
+      "skill": "Thunderbolt Order"
+    },
+    "C019": {
+      "lines": [
+        "I will destroy them all!",
+        "Beyond the walls...",
+        "Tatakae!"
+      ],
+      "skill": "Titan Shift"
+    },
+    "C020": {
+      "lines": [
+        "Mmh!",
+        "Mmmh mmh!",
+        "..."
+      ],
+      "skill": "Blood Demon Art"
+    },
+    "C021": {
+      "lines": [
+        "Yo.",
+        "Sorry, I got lost on the road of life.",
+        "Teamwork matters."
+      ],
+      "skill": "Lightning Blade"
+    },
+    "C022": {
+      "lines": [
+        "Rem is here.",
+        "Subaru-kun...",
+        "Leave it to me."
+      ],
+      "skill": "Morning Star"
+    },
+    "C023": {
+      "lines": [
+        "Total concentration breathing!",
+        "Nezuko, stay close.",
+        "I smell it too."
+      ],
+      "skill": "Water Surface Slash"
+    },
+    "C024": {
+      "lines": [
+        "Smash!",
+        "I can be a hero too.",
+        "Notes, notes, notes..."
+      ],
+      "skill": "Detroit Smash"
+    },
+    "C025": {
+      "lines": [
+        "Meat!",
+        "I'm gonna be King of the Pirates!",
+        "Shishishi!"
+      ],
+      "skill": "Gum-Gum Pistol"
+    },
+    "C026": {
+      "lines": [
+        "Eren...",
+        "This world is cruel.",
+        "I will protect him."
+      ],
+      "skill": "Thunder Spear"
+    },
+    "C027": {
+      "lines": [
+        "Nothing happened.",
+        "Which way is north?",
+        "Three swords style."
+      ],
+      "skill": "Onigiri Slash"
+    },
+    "C028": {
+      "lines": [
+        "Throughout heaven and earth...",
+        "Relax, I am the strongest.",
+        "Want some sweets?"
+      ],
+      "skill": "Hollow Purple"
+    },
+    "C029": {
+      "lines": [
+        "Thank you, Puck.",
+        "I am just Emilia.",
+        "Everyone, be careful!"
+      ],
+      "skill": "Ice Spear Rain"
+    },
+    "C030": {
+      "lines": [
+        "Clean this up.",
+        "Give up on your dreams and die.",
+        "Tch."
+      ],
+      "skill": "Spinning Slash"
+    },
+    "C031": {
+      "lines": [
+        "...",
+        "*bzzt*",
+        "*offers a flower*"
+      ],
+      "skill": "Beam Cannon"
+    },
+    "C032": {
+      "lines": [
+        "Bankai!",
+        "I protect my friends.",
+        "Get out of my way."
+      ],
+      "skill": "Getsuga Tensho"
+    },
+    "C033": {
+      "lines": [
+        "I ask of you, are you my master?",
+        "Excalibur!",
+        "A knight does not falter."
+      ],
+      "skill": "Excalibur"
+    },
+    "C034": {
+      "lines": [
+        "Hi, I'm Goku!",
+        "Let us fight!",
+        "I am hungry."
+      ],
+      "skill": "Kamehameha"
+    },
+    "C035": {
+      "lines": [
+        "Believe it!",
+        "I never go back on my word.",
+        "Ramen time!"
+      ],
+      "skill": "Rasengan"
+    },
+    "C036": {
+      "lines": [
+        "*roars*",
+        "Sync ratio 400%.",
+        "..."
+      ],
+      "skill": "Berserk"
+    },
+    "C037": {
+      "lines": [
+        "Hmph. Kit.",
+        "Do not get used to this.",
+        "*growls*"
+      ],
+      "skill": "Tailed Beast Bomb"
+    },
+    "C038": {
+      "lines": [
+        "Link start!",
+        "Switch!",
+        "I will clear this floor."
+      ],
+      "skill": "Starburst Stream"
+    },
+    "C900": {
+      "lines": [
+        "*big yawn*",
+        "Toto-ro!",
+        "*holds a leaf umbrella*"
+      ],
+      "skill": "Wind of the Forest"
+    }
+  }
+}

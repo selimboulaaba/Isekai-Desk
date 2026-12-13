@@ -1,0 +1,26 @@
+const { contextBridge, ipcRenderer } = require('electron');
+
+contextBridge.exposeInMainWorld('host', {
+  listThemes: () => ipcRenderer.invoke('themes:list'),
+  loadTheme: (id) => ipcRenderer.invoke('theme:load', id),
+  readSave: (themeId) => ipcRenderer.invoke('save:read', themeId),
+  writeSave: (themeId, data) => ipcRenderer.invoke('save:write', themeId, data),
+  deleteSave: (themeId) => ipcRenderer.invoke('save:delete', themeId),
+  listSlots: () => ipcRenderer.invoke('slots:list'),
+  writeSlot: (slot, data) => ipcRenderer.invoke('slots:write', slot, data),
+  readSlot: (slot) => ipcRenderer.invoke('slots:read', slot),
+  deleteSlot: (slot) => ipcRenderer.invoke('slots:delete', slot),
+  readSettings: () => ipcRenderer.invoke('settings:read'),
+  writeSettings: (data) => ipcRenderer.invoke('settings:write', data),
+  exportSprites: (themeId, files) => ipcRenderer.invoke('sprites:export', themeId, files),
+  openThemesFolder: () => ipcRenderer.invoke('app:openThemesFolder'),
+  setClickThrough: (ignore) => ipcRenderer.send('win:clickthrough', ignore),
+  setPinned: (on) => ipcRenderer.send('win:pinned', on),
+  onPinned: (fn) => ipcRenderer.on('ui:pinned', (_e, on) => fn(on)),
+  quit: () => ipcRenderer.send('app:quit'),
+  onOpenPanel: (fn) => ipcRenderer.on('ui:openPanel', () => fn()),
+  dragStart: () => ipcRenderer.send('drag:start'),
+  dragEnd: () => ipcRenderer.send('drag:end'),
+  onDragCursor: (fn) => ipcRenderer.on('drag:cursor', (_e, data) => fn(data)),
+  onDisplayChanged: (fn) => ipcRenderer.on('display:changed', (_e, data) => fn(data)),
+});

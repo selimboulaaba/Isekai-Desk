@@ -1,0 +1,40 @@
+{
+  "size": [
+    112,
+    116
+  ],
+  "hit": [
+    36,
+    54,
+    0,
+    2
+  ],
+  "weak": [
+    [
+      6,
+      -31
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "armoredTitan_idle0.png",
+      "armoredTitan_idle1.png",
+      "armoredTitan_idle2.png",
+      "armoredTitan_idle3.png"
+    ],
+    "wind": [
+      "armoredTitan_wind0.png",
+      "armoredTitan_wind1.png"
+    ],
+    "stagger": [
+      "armoredTitan_stagger0.png",
+      "armoredTitan_stagger1.png"
+    ],
+    "broken": [
+      "armoredTitan_broken0.png",
+      "armoredTitan_broken1.png",
+      "armoredTitan_broken2.png",
+      "armoredTitan_broken3.png"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+Isekai Desk - Character Origin List
+====================================
+
+WORLD ROOKIES
+ - Deckhand - One Piece (world: Thousand Sunny)
+ - Genin - Naruto (world: Hidden Leaf Village)
+ - Kame Pupil - Dragon Ball (world: Kame House)
+ - Trainer - Pokémon (world: Pallet Town)
+ - UA Pupil - My Hero Academia (world: U.A. High School)
+ - Student - Your Name (world: Miyamizu Shrine)
+ - Yuna - Spirited Away (world: Aburaya Bathhouse)
+ - Trainee - Demon Slayer (world: Fujikasane Mountain)
+ - Cadet - Attack on Titan (world: Shiganshina District)
+ - Pilot - Neon Genesis Evangelion (world: Tokyo-3)
+
+COLLECTIBLE CHARACTERS
+ - Sakura | Naruto | rarity 1
+ - Usopp | One Piece | rarity 1
+ - Kiki | Kiki's Delivery Service | rarity 1
+ - Doraemon | Doraemon | rarity 1
+ - Kyubey | Madoka Magica | rarity 1
+ - Ochaco | My Hero Academia | rarity 1
+ - Nami | One Piece | rarity 1
+ - Rei | Sailor Moon | rarity 1
+ - Gundam | Mobile Suit Gundam | rarity 1
+ - Rock Lee | Naruto | rarity 1
+ - Natsu | Fairy Tail | rarity 2
+ - Inuyasha | Inuyasha | rarity 2
+ - Usagi | Sailor Moon | rarity 2
+ - Edward | Fullmetal Alchemist | rarity 2
+ - Gon | Hunter x Hunter | rarity 2
+ - Winry | Fullmetal Alchemist | rarity 2
+ - Megumin | Konosuba | rarity 2
+ - Ash | Pokémon | rarity 2
+ - Eren | Attack on Titan | rarity 2
+ - Nezuko | Demon Slayer | rarity 3
+ - Kakashi | Naruto | rarity 3
+ - Rem | Re:Zero | rarity 3
+ - Tanjiro | Demon Slayer | rarity 3
+ - Deku | My Hero Academia | rarity 3
+ - Luffy | One Piece | rarity 3
+ - Mikasa | Attack on Titan | rarity 3
+ - Zoro | One Piece | rarity 3
+ - Gojo | Jujutsu Kaisen | rarity 4
+ - Emilia | Re:Zero | rarity 4
+ - Levi | Attack on Titan | rarity 4
+ - Laputa Bot | Castle in the Sky | rarity 4
+ - Ichigo | Bleach | rarity 4
+ - Saber | Fate/stay night | rarity 4
+ - Goku | Dragon Ball | rarity 5
+ - Naruto | Naruto | rarity 5
+ - Eva-01 | Evangelion | rarity 5
+ - Kurama | Naruto | rarity 5
+ - Kirito | Sword Art Online | rarity 5
+ - Totoro | My Neighbor Totoro | rarity 4
+
+Total collectible characters: 39
+Total world rookies: 10

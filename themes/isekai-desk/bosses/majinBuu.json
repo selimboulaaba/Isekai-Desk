@@ -1,0 +1,38 @@
+{
+  "size": [
+    104,
+    108
+  ],
+  "hit": [
+    44,
+    52,
+    0,
+    2
+  ],
+  "weak": [
+    [
+      3,
+      -49
+    ],
+    [
+      0,
+      -2
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "majinBuu_idle0.png",
+      "majinBuu_idle1.png",
+      "majinBuu_idle2.png",
+      "majinBuu_idle3.png"
+    ],
+    "wind": [
+      "majinBuu_wind0.png",
+      "majinBuu_wind1.png"
+    ],
+    "stagger": [
+      "majinBuu_stagger0.png",
+      "majinBuu_stagger1.png"
+    ]
+  }
+}

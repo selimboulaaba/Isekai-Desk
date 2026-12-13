@@ -1,0 +1,1066 @@
+{
+  "_comment": "Game rules recovered from PC FISH (GameConfig, CSV tables, decompiled methods). Themes may override any key via theme.balance.",
+  "pixelsPerUnit": 200,
+  "growth": {
+    "mid": 3,
+    "max": 6,
+    "eatCooldownSec": 3,
+    "expPerEat": 1
+  },
+  "food": {
+    "maxAlive": 5,
+    "initialCount": 3,
+    "spawnIntervalByTankLevel": [
+      {
+        "minLevel": 10,
+        "sec": 1.5
+      },
+      {
+        "minLevel": 6,
+        "sec": 2
+      },
+      {
+        "minLevel": 3,
+        "sec": 2.5
+      },
+      {
+        "minLevel": 0,
+        "sec": 3.5
+      }
+    ],
+    "edgePadding": 0.3,
+    "bobAmplitude": 0.1,
+    "minBobSpeed": 0.5,
+    "maxBobSpeed": 1.2,
+    "_note": "maxAlive and initialCount are per floor.",
+    "goldenChance": 0.04,
+    "goldenExp": 10,
+    "goldenExpPctOfLevel": 0.005,
+    "_goldenNote": "A rare golden onigiri: whoever eats it gives a burst of exp (scaled to the level)."
+  },
+  "bubbles": {
+    "minIntervalSec": 2,
+    "maxIntervalSec": 6,
+    "riseHeight": 0.1,
+    "durationSec": 1.5,
+    "edgePadding": 0.3
+  },
+  "swim": {
+    "minSpeed": 0.05,
+    "maxSpeed": 0.5,
+    "turnSpeed": 2,
+    "edgePadding": 0.25,
+    "arriveDistance": 0.1,
+    "minVerticalTravel": 0.35,
+    "minIdleTime": 0,
+    "maxIdleTime": 1.5,
+    "detectRadius": 1,
+    "chaseSpeed": 1.2,
+    "scanInterval": 0.25,
+    "eatDistance": 0.2,
+    "scareFleeDistance": 0.6,
+    "scareDuration": 0.3,
+    "clickScareRadius": 0.5
+  },
+  "breed": {
+    "heartsMax": 5,
+    "heartRefillSec": 240,
+    "parentCooldownMin": 1,
+    "childCooldownMin": 3,
+    "expPerNonBasicParent": 10,
+    "breedMaxCount": {
+      "1": 3,
+      "2": 3,
+      "3": 2,
+      "4": 2,
+      "5": 1
+    },
+    "_breedMaxCountNote": "Server-assigned in the original (unknown); basic entities are unlimited.",
+    "levelTable": {
+      "0": [
+        10000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        9200,
+        800,
+        0,
+        0,
+        0
+      ],
+      "2": [
+        8000,
+        1800,
+        200,
+        0,
+        0
+      ],
+      "3": [
+        6000,
+        3500,
+        500,
+        0,
+        0
+      ],
+      "4": [
+        4500,
+        4300,
+        1100,
+        100,
+        0
+      ],
+      "5": [
+        0,
+        6200,
+        3500,
+        300,
+        0
+      ],
+      "6": [
+        0,
+        5000,
+        4500,
+        480,
+        20
+      ],
+      "7": [
+        0,
+        0,
+        7000,
+        2850,
+        150
+      ],
+      "8": [
+        0,
+        0,
+        5500,
+        4200,
+        300
+      ],
+      "9": [
+        0,
+        0,
+        0,
+        8500,
+        1500
+      ],
+      "10": [
+        0,
+        0,
+        0,
+        7000,
+        3000
+      ]
+    },
+    "expPerBreed": 5,
+    "_levelTableNote": "Rebalanced v3: rarer high ranks than PC FISH so the Book takes weeks, not hours.",
+    "_cooldownNote": "Hearts are the real limit on recruiting; cooldowns only stop the same pair being reused instantly."
+  },
+  "merge": {
+    "materialCount": 10
+  },
+  "grades": {
+    "variantsPerGrade": {
+      "1": 5,
+      "2": 4,
+      "3": 3,
+      "4": 2,
+      "5": 1
+    },
+    "rollWeights": {
+      "1": 6000,
+      "2": 2600,
+      "3": 1000,
+      "4": 330,
+      "5": 70
+    },
+    "_rollWeightsNote": "Server-side in the original (unknown). Tune freely."
+  },
+  "entityMaxCount": 999,
+  "largeEntityMinTankLevel": 4,
+  "floors": {
+    "_comment": "Stacked worlds: every location is its own floor of the same size (world units). Each floor holds up to slots characters and spawns its own food.",
+    "width": 2.8,
+    "height": 0.8,
+    "slots": 5
+  },
+  "tankLevels": [
+    {
+      "level": 1,
+      "requireExp": 25,
+      "rewardBasic": true,
+      "rewardDecor": 3,
+      "refillHearts": true
+    },
+    {
+      "level": 2,
+      "requireExp": 200,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 3,
+      "requireExp": 1000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 4,
+      "requireExp": 4000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 5,
+      "requireExp": 12000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 6,
+      "requireExp": 32000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 7,
+      "requireExp": 80000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 8,
+      "requireExp": 170000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 9,
+      "requireExp": 320000,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    },
+    {
+      "level": 10,
+      "requireExp": 0,
+      "rewardBasic": true,
+      "rewardDecor": 1,
+      "refillHearts": true
+    }
+  ],
+  "_tankLevelsNote": "v4: each level unlocks the next floor; requirements roughly x2-x4 per step so the first life lasts weeks. Each soul multiplies them by (1 + soul.levelExpMult x souls).",
+  "achievements": [
+    {
+      "type": "Raise",
+      "value": 3
+    },
+    {
+      "type": "Tank",
+      "value": 1
+    },
+    {
+      "type": "Tank",
+      "value": 4
+    },
+    {
+      "type": "Tank",
+      "value": 9
+    },
+    {
+      "type": "Breed",
+      "value": 5
+    },
+    {
+      "type": "Breed",
+      "value": 50
+    },
+    {
+      "type": "Breed",
+      "value": 500
+    },
+    {
+      "type": "Merge",
+      "value": 1
+    },
+    {
+      "type": "Merge",
+      "value": 10
+    },
+    {
+      "type": "Merge",
+      "value": 100
+    },
+    {
+      "type": "Deco",
+      "value": 1
+    },
+    {
+      "type": "Species",
+      "value": 10
+    },
+    {
+      "type": "Species",
+      "value": 20
+    },
+    {
+      "type": "Species",
+      "value": 30
+    },
+    {
+      "type": "Rare3Star",
+      "value": 1
+    },
+    {
+      "type": "Rare4Star",
+      "value": 1
+    },
+    {
+      "type": "Rare5Star",
+      "value": 1
+    },
+    {
+      "type": "Legendary3Star",
+      "value": 1
+    },
+    {
+      "type": "Legendary4Star",
+      "value": 1
+    },
+    {
+      "type": "Legendary5Star",
+      "value": 1
+    },
+    {
+      "type": "Myth3Star",
+      "value": 1
+    },
+    {
+      "type": "Myth4Star",
+      "value": 1
+    },
+    {
+      "type": "Myth5Star",
+      "value": 1
+    },
+    {
+      "type": "Tap",
+      "value": 10
+    },
+    {
+      "type": "Craft",
+      "value": 1
+    },
+    {
+      "type": "Comet",
+      "value": 1
+    },
+    {
+      "type": "Comet",
+      "value": 10
+    },
+    {
+      "type": "DailyStreak",
+      "value": 7
+    },
+    {
+      "type": "Boss",
+      "value": 1
+    },
+    {
+      "type": "Boss",
+      "value": 25
+    },
+    {
+      "type": "Boss",
+      "value": 250
+    },
+    {
+      "type": "Shenron",
+      "value": 1
+    },
+    {
+      "type": "Shenron",
+      "value": 10
+    },
+    {
+      "type": "Reincarnate",
+      "value": 1
+    },
+    {
+      "type": "Reincarnate",
+      "value": 5
+    },
+    {
+      "type": "Quest",
+      "value": 30
+    },
+    {
+      "type": "Bond",
+      "value": 3
+    },
+    {
+      "type": "Bond",
+      "value": 5
+    },
+    {
+      "type": "Expedition",
+      "value": 1
+    },
+    {
+      "type": "Expedition",
+      "value": 25
+    },
+    {
+      "type": "Expedition",
+      "value": 200
+    },
+    {
+      "type": "Golden",
+      "value": 1
+    },
+    {
+      "type": "Golden",
+      "value": 50
+    },
+    {
+      "type": "Dungeon",
+      "value": 5
+    },
+    {
+      "type": "Dungeon",
+      "value": 10
+    },
+    {
+      "type": "Dungeon",
+      "value": 20
+    },
+    {
+      "type": "Affinity",
+      "value": 1
+    },
+    {
+      "type": "Affinity",
+      "value": 4
+    },
+    {
+      "type": "HiddenBond",
+      "value": 1
+    },
+    {
+      "type": "HiddenBond",
+      "value": 7
+    },
+    {
+      "type": "HiddenBond",
+      "value": 14
+    },
+    {
+      "type": "Festival",
+      "value": 1
+    },
+    {
+      "type": "Perfect",
+      "value": 10
+    }
+  ],
+  "daily": {
+    "_comment": "New feature: daily gift. Streak resets if a day is missed; the 7-day cycle repeats.",
+    "bonusHeartCap": 5,
+    "rewards": [
+      {
+        "exp": 5,
+        "hearts": 1
+      },
+      {
+        "exp": 10,
+        "hearts": 1
+      },
+      {
+        "exp": 15,
+        "hearts": 2
+      },
+      {
+        "exp": 20,
+        "hearts": 2
+      },
+      {
+        "exp": 30,
+        "hearts": 3
+      },
+      {
+        "exp": 40,
+        "hearts": 3
+      },
+      {
+        "exp": 50,
+        "hearts": 3,
+        "entityRarity": 2,
+        "tickets": 1
+      }
+    ]
+  },
+  "events": {
+    "comet": {
+      "_comment": "New feature: a shooting star crosses the tank; click it for exp + a food burst.",
+      "minIntervalMin": 3,
+      "maxIntervalMin": 7,
+      "durationSec": 8,
+      "exp": 10,
+      "foodBurst": 6,
+      "hitRadius": 0.3,
+      "expPctOfLevel": 0.004
+    }
+  },
+  "handFeed": {
+    "_comment": "New feature: double-click inside the tank to drop food.",
+    "cooldownSec": 1
+  },
+  "start": {
+    "_comment": "A fresh game starts with enough grown rookies to recruit twice right away (no waiting).",
+    "rookies": 4,
+    "grown": true
+  },
+  "snack": {
+    "_comment": "Rebalanced: grown rookies and characters keep eating onigiri for exp, so exp never stalls. Rarer characters give more.",
+    "cooldownSec": 20,
+    "expByRarity": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "_balanceNote": "v4 progression: longer level curve, soul-scaled levels, capped soul bonuses and offline training, winnable bosses, send home. v3: rank caps, pity, spotlight, Dragon Ball fever, Rift bosses, daily quests, summon tickets, offline training, Reincarnation.",
+  "rankUnlock": {
+    "_comment": "World level needed before a rank can drop from Recruit/Fusion/tickets. Rolls above the cap fall to the highest unlocked rank. Each Reincarnation unlocks them 1 level earlier.",
+    "byRarity": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 6,
+      "5": 8
+    }
+  },
+  "pity": {
+    "_comment": "Recruits without a drop of that rank or better. The next one is guaranteed once the counter reaches the limit (only for unlocked ranks).",
+    "a": {
+      "rarity": 3,
+      "limit": 20
+    },
+    "s": {
+      "rarity": 4,
+      "limit": 60
+    },
+    "soulReduceS": 5
+  },
+  "spotlight": {
+    "_comment": "One A/S/SS character per day gets a rate-up: when that rank drops, it is the spotlight character this often (out of 10000).",
+    "minRarity": 3,
+    "chance": 5000
+  },
+  "shenron": {
+    "_comment": "Catch 7 Dragon Balls: Shenron grants a Fever (exp x mult, faster food) and bonus hearts.",
+    "balls": 7,
+    "feverSec": 120,
+    "expMult": 2,
+    "foodMult": 2,
+    "hearts": 3
+  },
+  "boss": {
+    "_comment": "Rift raids: a world boss (one per world, see src/world/bosses.js) tears open its own arena on a visible floor. Click it, hit its glowing weak point, fill the break gauge to stagger it, interrupt its telegraphed attacks and unleash the team ultimate before time runs out.",
+    "minIntervalMin": 8,
+    "maxIntervalMin": 16,
+    "durationSec": 40,
+    "hitRadius": 0.17,
+    "tapDamage": 1,
+    "hpBase": 450,
+    "hpPerLevel": 70,
+    "hpSoulMult": 0.2,
+    "eliteChance": 0.15,
+    "eliteHpMult": 2.2,
+    "eliteRewardMult": 3,
+    "dpsPerPower": 0.2,
+    "expBase": 20,
+    "expPerLevel": 12,
+    "heartChance": 0.35,
+    "ticketChanceElite": 0.5,
+    "names": [
+      "Rift Demon"
+    ],
+    "comboStep": 0.05,
+    "comboMax": 30,
+    "comboWindowSec": 0.7,
+    "critChance": 0.12,
+    "critMult": 3,
+    "expPctOfLevel": 0.015,
+    "firstDelayMin": 3,
+    "introSec": 1.6,
+    "phase2At": 0.5,
+    "phaseRoarSec": 0.9,
+    "breakMax": 28,
+    "breakPerVolley": 0.25,
+    "staggerSec": 4,
+    "staggerDamageMult": 2,
+    "weakPointMult": 2,
+    "weakPointBreak": 3,
+    "weakPointRadius": 0.065,
+    "telegraphSec": 1.8,
+    "interruptHits": 7,
+    "attackStunSec": 3.5,
+    "attackTimeDrainSec": 3,
+    "ultChargePct": 0.4,
+    "ultDamagePct": 0.16,
+    "ultPowerMult": 3,
+    "ultStaggerSec": 2,
+    "gradeExpMult": {
+      "S": 1.5,
+      "A": 1.25,
+      "B": 1.1,
+      "C": 1
+    },
+    "firstClearTickets": 1
+  },
+  "power": {
+    "_comment": "Character power: rarity base x (1 + gradeBonus x (stars-1)). Drives boss damage and offline training.",
+    "byRarity": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "gradeBonus": 0.5
+  },
+  "training": {
+    "_comment": "While the game is closed, placed characters train: exp per minute = total placed power x rate, capped at maxAwayHours and at maxPctOfLevel of the current level.",
+    "expPerPowerMin": 0.06,
+    "minAwayMin": 5,
+    "maxAwayHours": 10,
+    "maxPctOfLevel": 0.4
+  },
+  "quests": {
+    "_comment": "3 daily quests (picked per day) + a bonus summon ticket when all 3 are claimed.",
+    "perDay": 3,
+    "pool": [
+      {
+        "type": "feed",
+        "goal": 60,
+        "label": "Feed {n} onigiri"
+      },
+      {
+        "type": "breed",
+        "goal": 3,
+        "label": "Recruit {n} times"
+      },
+      {
+        "type": "comet",
+        "goal": 2,
+        "label": "Catch {n} Dragon Balls"
+      },
+      {
+        "type": "boss",
+        "goal": 2,
+        "label": "Defeat {n} Rift bosses"
+      },
+      {
+        "type": "merge",
+        "goal": 1,
+        "label": "Fuse {n} time"
+      },
+      {
+        "type": "tap",
+        "goal": 30,
+        "label": "Tap characters {n} times"
+      },
+      {
+        "type": "bossTaps",
+        "goal": 80,
+        "label": "Hit bosses {n} times"
+      },
+      {
+        "type": "expedition",
+        "goal": 1,
+        "label": "Complete {n} expedition"
+      },
+      {
+        "type": "golden",
+        "goal": 1,
+        "label": "Find {n} golden onigiri"
+      },
+      {
+        "type": "dungeon",
+        "goal": 5,
+        "label": "Win {n} dungeon fights"
+      },
+      {
+        "type": "perfect",
+        "goal": 3,
+        "label": "Land {n} perfect strikes in the Depths"
+      }
+    ],
+    "expBase": 15,
+    "expPerLevel": 10,
+    "heartsEach": 1,
+    "bonusTickets": 1,
+    "expPctOfLevel": 0.03
+  },
+  "ticket": {
+    "_comment": "A summon ticket recruits without parents or hearts using this breed-table row (still rank-capped, counts for pity).",
+    "tableRow": 6
+  },
+  "soul": {
+    "_comment": "Reincarnation at max level: back to level 1 with every character kept. Each soul gives these permanent bonuses (up to maxSouls) and multiplies level requirements by (1 + levelExpMult x souls).",
+    "expBonus": 0.25,
+    "heartsPerSoul": 1,
+    "maxBonusHearts": 3,
+    "bossDamageBonus": 0.2,
+    "levelExpMult": 1,
+    "maxSouls": 10
+  },
+  "release": {
+    "_comment": "Send home: removes characters from the roster (the Book keeps them) for exp = their power x expPerPower.",
+    "expPerPower": 2
+  },
+  "bonds": {
+    "_comment": "Crew Bonds: distinct characters of one series on the same floor multiply each member's power (and snack exp) by 1 + bonus. Home Turf: a character on its own series' world gets x homeTurfMult. Both stack.",
+    "homeTurfMult": 1.5,
+    "tiers": [
+      {
+        "count": 2,
+        "bonus": 0.1
+      },
+      {
+        "count": 3,
+        "bonus": 0.25
+      },
+      {
+        "count": 4,
+        "bonus": 0.5
+      },
+      {
+        "count": 5,
+        "bonus": 0.8
+      }
+    ]
+  },
+  "expeditions": {
+    "_comment": "Send 1-partyMax unplaced characters to an unlocked world. They return after the duration (also while the game is closed). Exp = party power x bond x (1 + homeBonus per member visiting its own world) x expPerPowerMin x minutes, at least flat and at most capPct of the current level. Loot chances are rolled on return.",
+    "slotsByLevel": [
+      {
+        "minLevel": 1,
+        "slots": 1
+      },
+      {
+        "minLevel": 3,
+        "slots": 2
+      },
+      {
+        "minLevel": 6,
+        "slots": 3
+      }
+    ],
+    "partyMax": 3,
+    "expPerPowerMin": 0.06,
+    "homeBonus": 0.25,
+    "homeTicketBonus": 0.04,
+    "maxTicketChance": 0.25,
+    "durations": [
+      {
+        "id": "scout",
+        "label": "Scout",
+        "min": 30,
+        "flat": 8,
+        "capPct": 0.025,
+        "heartChance": 0,
+        "ballChance": 0.15,
+        "ticketChance": 0
+      },
+      {
+        "id": "journey",
+        "label": "Journey",
+        "min": 120,
+        "flat": 25,
+        "capPct": 0.07,
+        "heartChance": 0.35,
+        "ballChance": 0.35,
+        "ticketChance": 0.03
+      },
+      {
+        "id": "odyssey",
+        "label": "Odyssey",
+        "min": 480,
+        "flat": 70,
+        "capPct": 0.16,
+        "heartChance": 0.75,
+        "ballChance": 0.7,
+        "ticketChance": 0.1
+      }
+    ]
+  },
+  "dungeon": {
+    "_comment": "Rift Depths: spend a key, pick up to partyMax characters, then at each depth open one of three doors. Fights cost party HP = damageScale x enemy/party power (at least minDamage). Retreat keeps all loot; falling keeps fallKeep of it. Every guardianEvery depths a Guardian blocks the way. First time reaching a milestone depth gives summon tickets.",
+    "keysMax": 3,
+    "keyRechargeHours": 6,
+    "partyMax": 4,
+    "hp": 100,
+    "minDamage": 3,
+    "damageScale": 14,
+    "enemyBase": 4,
+    "enemyPerLevel": 5,
+    "enemyGrowth": 1.15,
+    "expBase": 6,
+    "expPerLevel": 3,
+    "expPctOfLevel": 0.0025,
+    "expDepthGrowth": 0.12,
+    "guardianEvery": 5,
+    "fallKeep": 0.5,
+    "maxBlessings": 3,
+    "kinds": {
+      "battle": {
+        "weight": 45,
+        "enemyMult": 1,
+        "damageMult": 1,
+        "lootMult": 1,
+        "heartChance": 0.08,
+        "ballChance": 0.05
+      },
+      "elite": {
+        "weight": 18,
+        "enemyMult": 1.6,
+        "damageMult": 1.5,
+        "lootMult": 2.6,
+        "heartChance": 0.25,
+        "ticketChance": 0.04,
+        "ballChance": 0.12
+      },
+      "treasure": {
+        "weight": 14,
+        "lootMult": 0.8,
+        "heartChance": 0.15,
+        "ballChance": 0.1
+      },
+      "spring": {
+        "weight": 13,
+        "heal": 35,
+        "lootMult": 0
+      },
+      "shrine": {
+        "weight": 10,
+        "lootMult": 0
+      },
+      "guardian": {
+        "weight": 0,
+        "enemyMult": 2.2,
+        "damageMult": 1.8,
+        "lootMult": 5,
+        "heartChance": 0.6,
+        "ticketChance": 0.25,
+        "ballChance": 0.3
+      }
+    },
+    "blessings": [
+      {
+        "id": "might",
+        "name": "Blessing of Might",
+        "text": "+20% party power",
+        "power": 0.2
+      },
+      {
+        "id": "fortune",
+        "name": "Blessing of Fortune",
+        "text": "+30% loot",
+        "loot": 0.3
+      },
+      {
+        "id": "vigor",
+        "name": "Blessing of Vigor",
+        "text": "+40 HP now, +10% power",
+        "heal": 40,
+        "power": 0.1
+      }
+    ],
+    "milestones": [
+      {
+        "depth": 5,
+        "tickets": 1
+      },
+      {
+        "depth": 10,
+        "tickets": 1
+      },
+      {
+        "depth": 15,
+        "tickets": 2
+      },
+      {
+        "depth": 20,
+        "tickets": 3
+      }
+    ],
+    "_skill": "v9: every fight is a 3-strike timing clash. Score 0..1 (perfect 1, good 0.6, miss 0) scales damage taken (worstMult..bestMult) and loot. Enemy traits change which party stat counts. Guard charges halve the next fight.",
+    "guards": 2,
+    "guardMult": 0.5,
+    "clash": {
+      "strikes": 3,
+      "bestMult": 0.45,
+      "worstMult": 1.35,
+      "lootMin": 0.8,
+      "lootMax": 1.35,
+      "quickScore": 0.35,
+      "speed": 1.1,
+      "speedPerDepth": 0.045,
+      "perfect": 0.11,
+      "perfectMin": 0.05,
+      "perfectPerDepth": 0.003,
+      "goodMult": 2.6
+    },
+    "traits": {
+      "normal": {
+        "name": "Pack",
+        "text": "Total party power counts."
+      },
+      "armored": {
+        "name": "Armored",
+        "text": "Only your strongest member gets through: one big hitter counts.",
+        "strongestMult": 2.4
+      },
+      "swarm": {
+        "name": "Swarm",
+        "text": "Many small foes: a full party counts.",
+        "base": 0.4,
+        "perMember": 0.15
+      },
+      "cursed": {
+        "name": "Cursed",
+        "text": "Only crew bonds break the curse: same-series parties count.",
+        "base": 0.8,
+        "bondMult": 2.5
+      }
+    }
+  },
+  "affinity": {
+    "_comment": "Affinity grows with the things a character does. Each tier adds powerPerTier to its base power; tier 1 unlocks speech bubbles, the top tier a signature move in boss fights.",
+    "tiers": [
+      0,
+      25,
+      80,
+      200,
+      400
+    ],
+    "names": [
+      "New",
+      "Friend",
+      "Partner",
+      "Bonded",
+      "Soulmate"
+    ],
+    "powerPerTier": 0.03,
+    "gain": {
+      "snack": 0.25,
+      "bossWin": 6,
+      "expedition": 5,
+      "dungeonRun": 3,
+      "dungeonDoor": 1
+    },
+    "bubbleMinSec": 18,
+    "bubbleMaxSec": 40,
+    "signatureEverySec": 7,
+    "signatureDamageMult": 6
+  },
+  "festival": {
+    "_comment": "Each week (Monday to Sunday, local time) one unlocked world holds a festival: its series fights and snacks at seriesMult, and festival tokens drop. Tokens reset weekly.",
+    "seriesMult": 1.5,
+    "tokens": {
+      "quest": 3,
+      "bossOnFestivalFloor": 6,
+      "expeditionToFestivalWorld": 4,
+      "dungeonPerDepth": 1
+    },
+    "shop": [
+      {
+        "id": "prop",
+        "name": "Festival lanterns",
+        "text": "A string of paper lanterns for any floor (once)",
+        "cost": 40,
+        "once": true
+      },
+      {
+        "id": "ticket",
+        "name": "Summon ticket",
+        "text": "A recruit without parents, B rank or better",
+        "cost": 30
+      },
+      {
+        "id": "hearts",
+        "name": "3 hearts",
+        "text": "Recruit hearts, even past the normal maximum",
+        "cost": 8
+      },
+      {
+        "id": "exp",
+        "name": "Festival feast",
+        "text": "A share of this level in exp",
+        "cost": 12,
+        "expPctOfLevel": 0.06
+      }
+    ]
+  },
+  "shop": {
+    "_comment": "Memory shards come from sending characters home (power x shardsPerPower each). Spend them on a skin you have not found yet (power x skinCostPerPower) or on these items.",
+    "shardsPerPower": 1,
+    "skinCostPerPower": 12,
+    "items": [
+      {
+        "id": "key",
+        "name": "Dungeon key",
+        "text": "One more Rift Depths run (up to the key limit)",
+        "cost": 30
+      },
+      {
+        "id": "hearts",
+        "name": "5 hearts",
+        "text": "Recruit hearts, even past the normal maximum",
+        "cost": 25
+      },
+      {
+        "id": "ticket",
+        "name": "Summon ticket",
+        "text": "A recruit without parents, B rank or better",
+        "cost": 150
+      },
+      {
+        "id": "slot",
+        "name": "Expedition slot",
+        "text": "A permanent extra expedition slot",
+        "cost": 600,
+        "once": true
+      }
+    ]
+  },
+  "seasons": {
+    "_comment": "The worlds follow the real clock and calendar (Settings > Real time). Golden onigiri change with the season.",
+    "golden": {
+      "spring": "SAKURA",
+      "summer": "GOLDEN",
+      "autumn": "CHESTNUT",
+      "winter": "SNOW"
+    }
+  },
+  "inbox": {
+    "max": 40
+  }
+}

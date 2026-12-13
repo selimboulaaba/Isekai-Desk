@@ -1,0 +1,38 @@
+{
+  "size": [
+    120,
+    112
+  ],
+  "hit": [
+    44,
+    50,
+    0,
+    4
+  ],
+  "weak": [
+    [
+      0,
+      -34
+    ],
+    [
+      0,
+      16
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "noFace_idle0.png",
+      "noFace_idle1.png",
+      "noFace_idle2.png",
+      "noFace_idle3.png"
+    ],
+    "wind": [
+      "noFace_wind0.png",
+      "noFace_wind1.png"
+    ],
+    "stagger": [
+      "noFace_stagger0.png",
+      "noFace_stagger1.png"
+    ]
+  }
+}

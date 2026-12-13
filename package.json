@@ -1,0 +1,21 @@
+{
+  "name": "isekai-desk",
+  "version": "1.0.0",
+  "description": "Isekai Desk: a cozy desktop idle game where anime characters live in a tower of worlds on your taskbar (personal fan project).",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/",
+    "release": "node tools/build-release.js",
+    "simulate": "node tools/simulate-progression.mjs",
+    "branding": "python tools/make_branding.py",
+    "shot": "node tools/shot.js"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  },
+  "productName": "Isekai Desk",
+  "author": "Isekai Desk",
+  "private": true
+}

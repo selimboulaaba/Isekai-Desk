@@ -1,0 +1,8 @@
+# Normalise line endings in the repo (the working copy on Windows can keep CRLF).
+* text=auto
+# Windows scripts must stay CRLF for wscript.
+*.vbs text eol=crlf
+# Binary assets: never touch.
+*.png binary
+*.ico binary
+*.ttf binary

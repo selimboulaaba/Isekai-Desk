@@ -1,0 +1,38 @@
+{
+  "size": [
+    150,
+    116
+  ],
+  "hit": [
+    64,
+    46,
+    4,
+    10
+  ],
+  "weak": [
+    [
+      -27,
+      -26
+    ],
+    [
+      -4,
+      22
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "seaKing_idle0.png",
+      "seaKing_idle1.png",
+      "seaKing_idle2.png",
+      "seaKing_idle3.png"
+    ],
+    "wind": [
+      "seaKing_wind0.png",
+      "seaKing_wind1.png"
+    ],
+    "stagger": [
+      "seaKing_stagger0.png",
+      "seaKing_stagger1.png"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(npm test:*)",
+      "Bash(npm start)",
+      "Bash(npm run simulate:*)",
+      "Bash(npm run release)",
+      "Bash(node tools/shot.js:*)",
+      "Bash(node tools/simulate-progression.mjs:*)",
+      "Bash(node --test:*)",
+      "Bash(python tools/make_props.py:*)",
+      "Bash(python tools/make_branding.py:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf ../Play:*)",
+      "Bash(rm -rf ../Install:*)"
+    ]
+  }
+}

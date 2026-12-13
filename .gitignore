@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# local-only Claude Code settings (the shared ones live in .claude/settings.json)
+.claude/settings.local.json
+
+# scratch output
+*.log
+shot*.png
+.impeccable/
+new designs/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,38 @@
+{
+  "size": [
+    140,
+    116
+  ],
+  "hit": [
+    52,
+    54,
+    0,
+    2
+  ],
+  "weak": [
+    [
+      -12,
+      -34
+    ],
+    [
+      -12,
+      24
+    ]
+  ],
+  "frames": {
+    "idle": [
+      "shukaku_idle0.png",
+      "shukaku_idle1.png",
+      "shukaku_idle2.png",
+      "shukaku_idle3.png"
+    ],
+    "wind": [
+      "shukaku_wind0.png",
+      "shukaku_wind1.png"
+    ],
+    "stagger": [
+      "shukaku_stagger0.png",
+      "shukaku_stagger1.png"
+    ]
+  }
+}
